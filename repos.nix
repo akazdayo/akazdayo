@@ -274,7 +274,7 @@
     url = "https://github.com/akazdayo/wivrn-nix";
     stars = 1;
     language = "Nix";
-    pushedAt = "2026-11-22T12:00:24Z";
+    pushedAt = "2026-11-28T20:11:27Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -1684,7 +1684,7 @@
     url = "https://github.com/akazdayo/translog-nix-re";
     stars = 0;
     language = "Go";
-    pushedAt = "2026-11-20T04:12:01Z";
+    pushedAt = "2026-11-29T06:38:30Z";
     topics = [ ];
     archived = false;
     fork = false;
