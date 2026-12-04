@@ -34,7 +34,7 @@
     url = "https://github.com/akazdayo/nix-configs";
     stars = 5;
     language = "Nix";
-    pushedAt = "2026-12-02T18:20:58Z";
+    pushedAt = "2026-12-03T22:15:15Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -1365,6 +1365,16 @@
     stars = 0;
     language = "Nix";
     pushedAt = "2026-09-03T07:56:12Z";
+    topics = [ ];
+    archived = false;
+    fork = false;
+  }
+  {
+    name = "owo-sync";
+    url = "https://github.com/akazdayo/owo-sync";
+    stars = 0;
+    language = "Rust";
+    pushedAt = "2026-12-03T17:41:24Z";
     topics = [ ];
     archived = false;
     fork = false;
