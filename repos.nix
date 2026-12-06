@@ -34,7 +34,7 @@
     url = "https://github.com/akazdayo/nix-configs";
     stars = 5;
     language = "Nix";
-    pushedAt = "2026-12-05T04:31:50Z";
+    pushedAt = "2026-12-06T03:54:10Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -1718,6 +1718,16 @@
     topics = [ ];
     archived = false;
     fork = false;
+  }
+  {
+    name = "virtual-controller";
+    url = "https://github.com/akazdayo/virtual-controller";
+    stars = 0;
+    language = "Rust";
+    pushedAt = "2026-12-06T09:17:04Z";
+    topics = [ ];
+    archived = false;
+    fork = true;
   }
   {
     name = "voicechanger";
