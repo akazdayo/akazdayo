@@ -34,7 +34,7 @@
     url = "https://github.com/akazdayo/nix-configs";
     stars = 5;
     language = "Nix";
-    pushedAt = "2026-12-07T06:23:34Z";
+    pushedAt = "2026-12-08T08:35:57Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -1185,6 +1185,26 @@
     stars = 0;
     language = null;
     pushedAt = "2026-04-03T10:45:02Z";
+    topics = [ ];
+    archived = false;
+    fork = true;
+  }
+  {
+    name = "nipo";
+    url = "https://github.com/akazdayo/nipo";
+    stars = 0;
+    language = "Go";
+    pushedAt = "2026-12-08T09:24:11Z";
+    topics = [ ];
+    archived = false;
+    fork = false;
+  }
+  {
+    name = "nix";
+    url = "https://github.com/akazdayo/nix";
+    stars = 0;
+    language = null;
+    pushedAt = "2026-12-08T05:48:59Z";
     topics = [ ];
     archived = false;
     fork = true;
