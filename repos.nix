@@ -34,7 +34,7 @@
     url = "https://github.com/akazdayo/nix-configs";
     stars = 5;
     language = "Nix";
-    pushedAt = "2026-12-10T11:18:37Z";
+    pushedAt = "2026-12-11T12:29:36Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -614,7 +614,7 @@
     url = "https://github.com/akazdayo/akazdayo";
     stars = 0;
     language = "Nix";
-    pushedAt = "2026-12-09T16:44:06Z";
+    pushedAt = "2026-12-10T18:11:24Z";
     topics = [ "config" "github-config" ];
     archived = false;
     fork = false;
@@ -1143,8 +1143,8 @@
     name = "miside-sender";
     url = "https://github.com/akazdayo/miside-sender";
     stars = 0;
-    language = "Rust";
-    pushedAt = "2026-11-01T15:19:49Z";
+    language = "C#";
+    pushedAt = "2026-12-11T06:04:12Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -1504,7 +1504,7 @@
     url = "https://github.com/akazdayo/presentations";
     stars = 0;
     language = "Typst";
-    pushedAt = "2026-12-10T16:27:26Z";
+    pushedAt = "2026-12-11T16:07:00Z";
     topics = [ ];
     archived = false;
     fork = false;
