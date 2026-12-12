@@ -34,7 +34,7 @@
     url = "https://github.com/akazdayo/nix-configs";
     stars = 5;
     language = "Nix";
-    pushedAt = "2026-12-11T12:29:36Z";
+    pushedAt = "2026-12-12T12:28:35Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -614,7 +614,7 @@
     url = "https://github.com/akazdayo/akazdayo";
     stars = 0;
     language = "Nix";
-    pushedAt = "2026-12-10T18:11:24Z";
+    pushedAt = "2026-12-11T19:34:09Z";
     topics = [ "config" "github-config" ];
     archived = false;
     fork = false;
@@ -1514,7 +1514,7 @@
     url = "https://github.com/akazdayo/proton-nix";
     stars = 0;
     language = "Python";
-    pushedAt = "2026-12-07T00:25:38Z";
+    pushedAt = "2026-12-12T09:48:08Z";
     topics = [ ];
     archived = false;
     fork = false;
