@@ -34,7 +34,7 @@
     url = "https://github.com/akazdayo/nix-configs";
     stars = 5;
     language = "Nix";
-    pushedAt = "2026-12-13T10:13:44Z";
+    pushedAt = "2026-12-14T10:50:54Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -190,6 +190,16 @@
     fork = false;
   }
   {
+    name = "miside-sender";
+    url = "https://github.com/akazdayo/miside-sender";
+    stars = 1;
+    language = "C#";
+    pushedAt = "2026-12-11T06:04:12Z";
+    topics = [ ];
+    archived = false;
+    fork = false;
+  }
+  {
     name = "mitarasi-bot";
     url = "https://github.com/akazdayo/mitarasi-bot";
     stars = 1;
@@ -274,7 +284,7 @@
     url = "https://github.com/akazdayo/wivrn-nix";
     stars = 1;
     language = "Nix";
-    pushedAt = "2026-12-06T12:39:45Z";
+    pushedAt = "2026-12-13T18:30:28Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -614,7 +624,7 @@
     url = "https://github.com/akazdayo/akazdayo";
     stars = 0;
     language = "Nix";
-    pushedAt = "2026-12-12T18:13:17Z";
+    pushedAt = "2026-12-13T17:43:44Z";
     topics = [ "config" "github-config" ];
     archived = false;
     fork = false;
@@ -1140,16 +1150,6 @@
     fork = false;
   }
   {
-    name = "miside-sender";
-    url = "https://github.com/akazdayo/miside-sender";
-    stars = 0;
-    language = "C#";
-    pushedAt = "2026-12-11T06:04:12Z";
-    topics = [ ];
-    archived = false;
-    fork = false;
-  }
-  {
     name = "mistral-transcribe-web";
     url = "https://github.com/akazdayo/mistral-transcribe-web";
     stars = 0;
@@ -1504,7 +1504,7 @@
     url = "https://github.com/akazdayo/presentations";
     stars = 0;
     language = "Typst";
-    pushedAt = "2026-12-11T16:07:00Z";
+    pushedAt = "2026-12-14T13:21:30Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -1514,7 +1514,7 @@
     url = "https://github.com/akazdayo/proton-nix";
     stars = 0;
     language = "Python";
-    pushedAt = "2026-12-12T09:48:08Z";
+    pushedAt = "2026-12-14T08:04:09Z";
     topics = [ ];
     archived = false;
     fork = false;
