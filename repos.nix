@@ -230,6 +230,16 @@
     fork = false;
   }
   {
+    name = "nostr-nip05-template";
+    url = "https://github.com/akazdayo/nostr-nip05-template";
+    stars = 1;
+    language = null;
+    pushedAt = "2025-11-04T16:03:42Z";
+    topics = [ ];
+    archived = false;
+    fork = false;
+  }
+  {
     name = "nostr-profile";
     url = "https://github.com/akazdayo/nostr-profile";
     stars = 1;
@@ -624,7 +634,7 @@
     url = "https://github.com/akazdayo/akazdayo";
     stars = 0;
     language = "Nix";
-    pushedAt = "2026-12-13T17:43:44Z";
+    pushedAt = "2026-12-14T19:16:08Z";
     topics = [ "config" "github-config" ];
     archived = false;
     fork = false;
@@ -1300,16 +1310,6 @@
     fork = false;
   }
   {
-    name = "nostr-nip05-template";
-    url = "https://github.com/akazdayo/nostr-nip05-template";
-    stars = 0;
-    language = null;
-    pushedAt = "2025-11-04T16:03:42Z";
-    topics = [ ];
-    archived = false;
-    fork = false;
-  }
-  {
     name = "nostr-profile-embed";
     url = "https://github.com/akazdayo/nostr-profile-embed";
     stars = 0;
@@ -1514,7 +1514,7 @@
     url = "https://github.com/akazdayo/proton-nix";
     stars = 0;
     language = "Python";
-    pushedAt = "2026-12-14T08:04:09Z";
+    pushedAt = "2026-12-15T14:13:28Z";
     topics = [ ];
     archived = false;
     fork = false;
