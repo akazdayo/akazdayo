@@ -34,7 +34,7 @@
     url = "https://github.com/akazdayo/nix-configs";
     stars = 5;
     language = "Nix";
-    pushedAt = "2026-12-14T10:50:54Z";
+    pushedAt = "2026-12-16T10:38:14Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -634,7 +634,7 @@
     url = "https://github.com/akazdayo/akazdayo";
     stars = 0;
     language = "Nix";
-    pushedAt = "2026-12-14T19:16:08Z";
+    pushedAt = "2026-12-15T23:06:12Z";
     topics = [ "config" "github-config" ];
     archived = false;
     fork = false;
