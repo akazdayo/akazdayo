@@ -34,7 +34,7 @@
     url = "https://github.com/akazdayo/nix-configs";
     stars = 5;
     language = "Nix";
-    pushedAt = "2026-12-17T03:51:08Z";
+    pushedAt = "2026-12-18T03:22:00Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -634,7 +634,7 @@
     url = "https://github.com/akazdayo/akazdayo";
     stars = 0;
     language = "Nix";
-    pushedAt = "2026-12-16T14:23:47Z";
+    pushedAt = "2026-12-17T09:51:14Z";
     topics = [ "config" "github-config" ];
     archived = false;
     fork = false;
@@ -1220,6 +1220,16 @@
     fork = true;
   }
   {
+    name = "nix-cachyos-kernel-bin";
+    url = "https://github.com/akazdayo/nix-cachyos-kernel-bin";
+    stars = 0;
+    language = "Python";
+    pushedAt = "2026-12-17T13:39:45Z";
+    topics = [ ];
+    archived = false;
+    fork = false;
+  }
+  {
     name = "nix-dotenv";
     url = "https://github.com/akazdayo/nix-dotenv";
     stars = 0;
@@ -1514,7 +1524,7 @@
     url = "https://github.com/akazdayo/proton-nix";
     stars = 0;
     language = "Python";
-    pushedAt = "2026-12-17T00:22:38Z";
+    pushedAt = "2026-12-17T22:18:02Z";
     topics = [ ];
     archived = false;
     fork = false;
