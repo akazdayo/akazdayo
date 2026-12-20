@@ -34,7 +34,7 @@
     url = "https://github.com/akazdayo/nix-configs";
     stars = 5;
     language = "Nix";
-    pushedAt = "2026-12-19T04:17:36Z";
+    pushedAt = "2026-12-20T02:12:18Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -634,7 +634,7 @@
     url = "https://github.com/akazdayo/akazdayo";
     stars = 0;
     language = "Nix";
-    pushedAt = "2026-12-18T09:37:22Z";
+    pushedAt = "2026-12-19T09:14:22Z";
     topics = [ "config" "github-config" ];
     archived = false;
     fork = false;
@@ -1223,8 +1223,8 @@
     name = "nix-cachyos-kernel-bin";
     url = "https://github.com/akazdayo/nix-cachyos-kernel-bin";
     stars = 0;
-    language = "Python";
-    pushedAt = "2026-12-17T13:39:45Z";
+    language = "Nix";
+    pushedAt = "2026-12-20T03:30:31Z";
     topics = [ ];
     archived = false;
     fork = false;
