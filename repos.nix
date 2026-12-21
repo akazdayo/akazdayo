@@ -34,7 +34,7 @@
     url = "https://github.com/akazdayo/nix-configs";
     stars = 5;
     language = "Nix";
-    pushedAt = "2026-12-20T02:12:18Z";
+    pushedAt = "2026-12-21T02:48:36Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -220,6 +220,16 @@
     fork = false;
   }
   {
+    name = "nix-cachyos-kernel-bin";
+    url = "https://github.com/akazdayo/nix-cachyos-kernel-bin";
+    stars = 1;
+    language = "Nix";
+    pushedAt = "2026-12-20T03:30:31Z";
+    topics = [ ];
+    archived = false;
+    fork = false;
+  }
+  {
     name = "nix-tee-build";
     url = "https://github.com/akazdayo/nix-tee-build";
     stars = 1;
@@ -294,7 +304,7 @@
     url = "https://github.com/akazdayo/wivrn-nix";
     stars = 1;
     language = "Nix";
-    pushedAt = "2026-12-13T18:30:28Z";
+    pushedAt = "2026-12-20T09:45:41Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -634,7 +644,7 @@
     url = "https://github.com/akazdayo/akazdayo";
     stars = 0;
     language = "Nix";
-    pushedAt = "2026-12-19T09:14:22Z";
+    pushedAt = "2026-12-20T09:23:39Z";
     topics = [ "config" "github-config" ];
     archived = false;
     fork = false;
@@ -838,6 +848,16 @@
     topics = [ ];
     archived = false;
     fork = true;
+  }
+  {
+    name = "emotional-meet";
+    url = "https://github.com/akazdayo/emotional-meet";
+    stars = 0;
+    language = "JavaScript";
+    pushedAt = "2026-12-21T06:03:03Z";
+    topics = [ ];
+    archived = false;
+    fork = false;
   }
   {
     name = "enhanced-tetris";
@@ -1218,16 +1238,6 @@
     topics = [ ];
     archived = false;
     fork = true;
-  }
-  {
-    name = "nix-cachyos-kernel-bin";
-    url = "https://github.com/akazdayo/nix-cachyos-kernel-bin";
-    stars = 0;
-    language = "Nix";
-    pushedAt = "2026-12-20T03:30:31Z";
-    topics = [ ];
-    archived = false;
-    fork = false;
   }
   {
     name = "nix-dotenv";
