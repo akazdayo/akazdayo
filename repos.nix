@@ -280,6 +280,16 @@
     fork = false;
   }
   {
+    name = "proton-nix";
+    url = "https://github.com/akazdayo/proton-nix";
+    stars = 1;
+    language = "Python";
+    pushedAt = "2026-12-27T22:29:55Z";
+    topics = [ ];
+    archived = false;
+    fork = false;
+  }
+  {
     name = "rebocap-wivrn-bridge";
     url = "https://github.com/akazdayo/rebocap-wivrn-bridge";
     stars = 1;
@@ -304,7 +314,7 @@
     url = "https://github.com/akazdayo/wivrn-nix";
     stars = 1;
     language = "Nix";
-    pushedAt = "2026-12-20T09:45:41Z";
+    pushedAt = "2026-12-27T10:44:26Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -644,7 +654,7 @@
     url = "https://github.com/akazdayo/akazdayo";
     stars = 0;
     language = "Nix";
-    pushedAt = "2026-12-26T09:59:43Z";
+    pushedAt = "2026-12-27T10:17:32Z";
     topics = [ "config" "github-config" ];
     archived = false;
     fork = false;
@@ -1525,16 +1535,6 @@
     stars = 0;
     language = "Typst";
     pushedAt = "2026-12-14T13:21:30Z";
-    topics = [ ];
-    archived = false;
-    fork = false;
-  }
-  {
-    name = "proton-nix";
-    url = "https://github.com/akazdayo/proton-nix";
-    stars = 0;
-    language = "Python";
-    pushedAt = "2026-12-26T22:06:51Z";
     topics = [ ];
     archived = false;
     fork = false;
