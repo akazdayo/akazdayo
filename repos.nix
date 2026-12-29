@@ -654,7 +654,7 @@
     url = "https://github.com/akazdayo/akazdayo";
     stars = 0;
     language = "Nix";
-    pushedAt = "2026-12-27T10:17:32Z";
+    pushedAt = "2026-12-28T11:30:35Z";
     topics = [ "config" "github-config" ];
     archived = false;
     fork = false;
