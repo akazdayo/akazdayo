@@ -110,6 +110,16 @@
     fork = false;
   }
   {
+    name = "nagashi-udon";
+    url = "https://github.com/akazdayo/nagashi-udon";
+    stars = 2;
+    language = "Python";
+    pushedAt = "2026-12-30T13:31:13Z";
+    topics = [ ];
+    archived = false;
+    fork = false;
+  }
+  {
     name = "reproductive-nix-cache";
     url = "https://github.com/akazdayo/reproductive-nix-cache";
     stars = 2;
@@ -654,7 +664,7 @@
     url = "https://github.com/akazdayo/akazdayo";
     stars = 0;
     language = "Nix";
-    pushedAt = "2026-12-29T10:59:07Z";
+    pushedAt = "2026-12-30T10:45:58Z";
     topics = [ "config" "github-config" ];
     archived = false;
     fork = false;
