@@ -70,6 +70,16 @@
     fork = false;
   }
   {
+    name = "nagashi-udon";
+    url = "https://github.com/akazdayo/nagashi-udon";
+    stars = 3;
+    language = "Python";
+    pushedAt = "2027-01-01T05:56:44Z";
+    topics = [ ];
+    archived = false;
+    fork = false;
+  }
+  {
     name = "stole-your-voice";
     url = "https://github.com/akazdayo/stole-your-voice";
     stars = 3;
@@ -105,16 +115,6 @@
     stars = 2;
     language = "TypeScript";
     pushedAt = "2026-10-22T08:06:31Z";
-    topics = [ ];
-    archived = false;
-    fork = false;
-  }
-  {
-    name = "nagashi-udon";
-    url = "https://github.com/akazdayo/nagashi-udon";
-    stars = 2;
-    language = "Python";
-    pushedAt = "2026-12-30T13:31:13Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -294,7 +294,7 @@
     url = "https://github.com/akazdayo/proton-nix";
     stars = 1;
     language = "Python";
-    pushedAt = "2026-12-27T22:29:55Z";
+    pushedAt = "2026-12-31T23:45:53Z";
     topics = [ ];
     archived = false;
     fork = false;
@@ -664,7 +664,7 @@
     url = "https://github.com/akazdayo/akazdayo";
     stars = 0;
     language = "Nix";
-    pushedAt = "2026-12-30T10:45:58Z";
+    pushedAt = "2026-12-31T10:56:09Z";
     topics = [ "config" "github-config" ];
     archived = false;
     fork = false;
